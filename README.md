@@ -36,3 +36,19 @@ Link: https://learn.microsoft.com/en-us/collections/yz26f8y64n7k07?WT.mc_id=dotn
 - You assign values using the = operator (right to left)
 - Variable names should be descriptive and use camelCase
 - The var keyword lets the compiler infer the type from the value
+
+## Module 3: Perform basic operations on numbers in C#
+### What I accomplished:
+- Chose the right data types for my calculations
+- Performed arithmetic operations on numeric variables
+- Converted user input from strings to numbers
+- Built interactive programs that calculate real results
+
+### Key concepts to remember:
+- Numeric data types - int for whole numbers, decimal for precise decimals (like money), double for genreal decimal calculations
+- Arithmetic operators - +, =, *, /, and % for basic math
+- Order of operations - C# follows PEMDAS; use parentheses to control it
+- Compound assignment - +=, -=, *=, /= for updating a variable
+- Increment and decrement - ++ and -- for adding or subtracting 1
+- Type conversion - Convert.ToInt32(), Convert.ToDecimal(), cast like (int) and (decimal)
+- User input conversion - always convert Console.ReadLine() values before using them for math
