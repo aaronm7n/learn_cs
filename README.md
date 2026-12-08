@@ -19,3 +19,20 @@ Link: https://learn.microsoft.com/en-us/collections/yz26f8y64n7k07?WT.mc_id=dotn
 - Escape characters like \n and \t control formatting
 - Always end statements with a semicolon (;)
 - Text must be enclosed in double quotes (")
+
+## Module 2: Store data with variables in C#
+### What I accomplished:
+- Created literal calues of different data types
+- Declared and intitialized variables
+- Assigned values to variables and retrieve them later
+- Combined variables with literal text in formatted messages
+- Used var for implicit typing when appropriate
+
+### Key concepts to remember:
+- Literals are hard-coded values (like "hello", 42, or 3.14)
+- Variables are containers that store values and can change
+- Different data types serve different purposes: string, int, decimal, bool, char
+- Variables must be declared witha  type before you can use them
+- You assign values using the = operator (right to left)
+- Variable names should be descriptive and use camelCase
+- The var keyword lets the compiler infer the type from the value
