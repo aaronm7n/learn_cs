@@ -52,3 +52,15 @@ Link: https://learn.microsoft.com/en-us/collections/yz26f8y64n7k07?WT.mc_id=dotn
 - Increment and decrement - ++ and -- for adding or subtracting 1
 - Type conversion - Convert.ToInt32(), Convert.ToDecimal(), cast like (int) and (decimal)
 - User input conversion - always convert Console.ReadLine() values before using them for math
+
+## Module 4: Add decision logic to your code in C#
+### What I accomplished:
+- Used Boolean expressions and comparison operators to evaluate conditions, if, else if, and else statements to control which code runs
+- Used logical operators (&&, ||, !) to combine multiple conditions
+
+### Key concepts to remember:
+- if statements evaluate a statement to be true or false and if true will execute the code inside of the statement
+- if else statements are used to chain if statements and control code flow
+- && is used to evaluate if 2 things are true and if they are will return true
+- || is used to evaluate if 1 of 2 things are true and if one is will return true
+- ! is used to flip the value of a Boolean
