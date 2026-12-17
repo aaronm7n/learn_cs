@@ -64,3 +64,26 @@ while (attempts < 3);
     Attempt number 2
     Attempt number 3
 */
+// This pattern is useful for menus and retry prompts, where you need to show something to the user at least ince before deciding whether to repeat it.
+
+// TIP: Choose descriptive loop variable names when they represent something meaningful, like attempts or health.
+// Reserve short names like i for simple counters where the meaning is obvious from context.
+
+
+/* Choosing the right loop */
+
+/*
+    Choose a for loop when:
+        - You know how many times you want to repeat the action.
+        - You want an automatic exit after a certain number or repetitions
+        - You want a counter variable to track how many times the loop has run
+    
+    Choose a while loop when:
+        - The total number of repetitions depends on a variable's state.
+        - You're waiting for something specific to happen before stopping the loop, such as user input.
+        - The loop might not need to run at all if the condition starts out false.
+
+    Choose a do-while loop when:
+        - You need the loop body to run at least once, regardless of the condition.
+        - You're validating user input and want to prompt the user at least one time befroe checking whether to repeat.
+*/
