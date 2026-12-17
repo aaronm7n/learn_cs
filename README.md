@@ -77,3 +77,11 @@ Link: https://learn.microsoft.com/en-us/collections/yz26f8y64n7k07?WT.mc_id=dotn
 - Use do-while loops to gurantee that a block of code runs at least once
 - Use break to exit a loop early
 - Use continue to skip the individual iterations of a loop
+
+### Module 2: Organize data with arrays and lists in C#
+#### What I accomplished:
+- Learned how to organize related data using C#'s two most fundamental collection types
+
+#### Key concepts to remember:
+- Use arrays to store a fixed-size sequence of items and access them by index
+- Use List< > to store a resizable sequence of items and add, remove, or update them as your program runs
