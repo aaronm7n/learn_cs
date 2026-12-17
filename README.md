@@ -68,8 +68,8 @@ Link: https://learn.microsoft.com/en-us/collections/yz26f8y64n7k07?WT.mc_id=dotn
 
 ## Lesson 2: Create and run simple C# console applications
 ### Module 1: Repeat actions with loops in C#
-#### What I learned:
-- How to repeat actions in C# using loops
+#### What I accomplished:
+- Used loops to repeat actions in C#
 
 #### Key concepts to remember:
 - Use for loops to repeat an action a known number of times
